@@ -13,7 +13,7 @@ How to install ?
 📍Step 2 : ssh remote openwrt and run this command
 
 ```
-rm -f exroot.sh && wget https://github.com/Chlodwig742/Increase-openwrt25.12-disk-space/blob/main/exroot.sh && chmod 777 exroot.sh && sh exroot.sh
+rm -f exroot.sh && wget https://raw.githubusercontent.com/Chlodwig742/Increase-openwrt25.12-disk-space/refs/heads/main/exroot.sh && chmod 777 exroot.sh && sh exroot.sh
 ```
 
 
